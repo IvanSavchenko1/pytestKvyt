@@ -1,0 +1,19 @@
+# Віртуальне оточення
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# pytest
+.pytest_cache/
+
+# Секрети й локальні налаштування
+.env
+
+# IDE та ОС
+.idea/
+.vscode/
+.DS_Store
